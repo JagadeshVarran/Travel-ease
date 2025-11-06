@@ -1,0 +1,54 @@
+function validate() {
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let pass = document.getElementById("password").value;
+      let conpass = document.getElementById("conpass").value;
+
+      if (name === "" || email === "" || pass === "" || conpass === "") {
+        alert("All fields are required!");
+      } 
+      
+        let sample =("@gmail.com");
+        let sample2= email.slice(-10);
+      if (sample!=sample2) {
+        alert('not valid email')
+      }
+
+      if (pass.lenth<6){
+        alert('at least 6 characters')
+      }
+
+      if(pass!==conpass){
+        alert('password not match')
+      }
+    if (name !== "" && sample2== sample && pass !=="" && conpass !== "") {
+        alert("Success")
+      } 
+      
+    
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Form Validation</title>
+</head>
+<body>
+  <h2>Registration Form</h2>
+
+  <label>Name</label>
+  <input id="name" type="text"><br><br>
+
+  <label>Email</label>
+  <input id="email" type="email"><br><br>
+
+  <label>Password</label>
+  <input id="password" type="password"><br><br>
+
+  <label>Confirm Password</label>
+  <input id="conpass" type="password"><br><br>
+
+  <button onclick="validate()">Submit</button>
+  </body>
+  </html>
